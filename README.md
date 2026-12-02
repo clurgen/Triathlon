@@ -1,18 +1,32 @@
-# Triathlon
-  **Présentation du projet :**
->Le but est de réaliser un programme C# qui permet de consulter et mettre à jour des participants, des resultats et des épreuves a une compétition de Triathlon via C#
+# Triathlon — gestion de compétition en C#
 
-**Diagramme de classe**
-![alt text](https://github.com/clurgen/Triathlon/blob/master/Class_Diagram.png)
+> TP de BTS SIO de programmation objet : modéliser un triathlon (épreuves, participants, résultats) et calculer les temps.
 
-**Compétences mise en oeuvre :**
-  >Getion de classe
-  >Methodes
-  >Constructeurs
-  >Accesseurs/Mutateurs
+![C#](https://img.shields.io/badge/C%23-console-239120?logo=csharp&logoColor=white)
 
-**Le développement tourne autour de la mise en place de methodes adaptés à l'épreuve de Triathlon:**
+## Contexte
 
-|Développement                                         |Langages |Technique de programmation                           |
-|------------------------------------------------------|:-------:|----------------------------------------------------:|
-|Créer des methodes adaptées à des demandes specifiques |C#      |Programmation procédural                             |
+Travail pratique de **BTS SIO** (mars 2019).
+
+## Fonctionnalités
+
+- Classes `Tri` (nature, distances natation / vélo / course), `Epreuve` (nom, distance, temps éliminatoire), `Participant`, `Resultats`.
+- Ajout de résultats par participant, calcul du **temps total**, vérification d'un résultat par épreuve, détection d'un participant **hors délai**.
+- Diagramme de classes fourni.
+
+## Notions mises en œuvre
+
+Gestion de classes, méthodes, constructeurs, accesseurs / mutateurs, listes.
+
+## Lancement
+
+Ouvrir dans Visual Studio puis exécuter `Program.cs`. [À COMPLÉTER : fichier solution absent du dépôt]
+
+## Ce que ce projet m'a appris
+
+- Traduire un énoncé métier en classes avec des responsabilités claires et des associations.
+
+## Pistes d'amélioration
+
+- Propriétés C# à la place des méthodes `GetX/SetX`, tests unitaires, persistance en base.
+- Dépôt pédagogique : candidat à l'**archivage**.
